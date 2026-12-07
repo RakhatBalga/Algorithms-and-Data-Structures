@@ -18,6 +18,7 @@ Easy/     Medium/     Hard/
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers (opposite ends) | time O(n), space O(1) | [Python](Easy/125-Valid-Palindrome.py) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Dict counter (count, then check values) | time O(n), space O(n) | [Python](Easy/169-Majority-Element.py) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays & Hashing (set) | time O(n), space O(n) | [Python](Easy/217-Contains-Duplicate.py) |
+| 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Dict as memory (number → last position) | time O(n), space O(n) | [Python](Easy/219-Contains-Duplicate-II.py) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Dict as counter | time O(n), space O(1) (at most 26 letters per dict) | [Python](Easy/242-Valid-Anagram.py) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two pointers (opposite ends) | time O(n), space O(1) | [Python](Easy/344-Reverse-String.py) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Dict counter: count the supply, then use it up | time O(n + m), space O(1) (at most 26 letters) | [Python](Easy/383-Ransom-Note.py) |
