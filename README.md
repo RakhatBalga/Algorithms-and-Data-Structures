@@ -24,6 +24,7 @@ Easy/     Medium/     Hard/
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Dict counter: count the supply, then use it up | time O(n + m), space O(1) (at most 26 letters) | [Python](Easy/383-Ransom-Note.py) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Dict counter + 2nd pass in original order | time O(n), space O(1) (≤ 26 letters) | [Python](Easy/387-First-Unique-Character-in-a-String.py) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash set + counter | time O(n + m), space O(m)   (n = len(stones), m = len(jewels)) | [Python](Easy/771-Jewels-and-Stones.py) |
+| 961 | [N-Repeated Element in Size 2N Array](https://leetcode.com/problems/n-repeated-element-in-size-2n-array/) | Easy | Hash set: seen before? | time O(n), space O(n) | [Python](Easy/961-N-Repeated-Element-in-Size-2N-Array.py) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Dict counter + set uniqueness check | time O(n), space O(n) | [Python](Easy/1207-Unique-Number-of-Occurrences.py) |
 | 1346 | [Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist/) | Easy | Set as memory, two possible partners (double or half) | time O(n), space O(n) | [Python](Easy/1346-Check-If-N-and-Its-Double-Exist.py) |
 | 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | Easy | dict counter + running best (max, start -1) | time O(n), space O(n) | [Python](Easy/1394-Find-Lucky-Integer-in-an-Array.py) |
@@ -32,6 +33,7 @@ Easy/     Medium/     Hard/
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Easy | Dict counter / set, then len | time O(n), space O(1) (≤ 26 letters) | [Python](Easy/1832-Check-if-the-Sentence-Is-Pangram.py) |
 | 1941 | [Check if All Characters Have Equal Number of Occurrences](https://leetcode.com/problems/check-if-all-characters-have-equal-number-of-occurrences/) | Easy | Dict counter + len(set(values)) == 1 | time O(n), space O(1) (at most 26 letters) | [Python](Easy/1941-Check-if-All-Characters-Have-Equal-Number-of-Occurrences.py) |
 | 2351 | [First Letter to Appear Twice](https://leetcode.com/problems/first-letter-to-appear-twice/) | Easy | Hash set | time O(n), space O(1) (at most 26 letters) | [Python](Easy/2351-First-Letter-to-Appear-Twice.py) |
+| 2441 | [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) | Easy | Set as memory (partner = -num) + running best | time O(n), space O(n) | [Python](Easy/2441-Largest-Positive-Integer-That-Exists-With-Its-Negative.py) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | Easy | Dict counter, then read the counts | time O(n), space O(n) | [Python](Easy/3289-The-Two-Sneaky-Numbers-of-Digitville.py) |
 <!-- table:end -->
 
