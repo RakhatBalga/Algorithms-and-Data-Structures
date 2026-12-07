@@ -20,7 +20,7 @@ Easy/     Medium/     Hard/
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays & Hashing (set) | time O(n), space O(n) | [Python](Easy/217-Contains-Duplicate.py) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Dict as memory (number → last position) | time O(n), space O(n) | [Python](Easy/219-Contains-Duplicate-II.py) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Dict as counter | time O(n), space O(1) (at most 26 letters per dict) | [Python](Easy/242-Valid-Anagram.py) |
-| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two pointers (opposite ends) | time O(n), space O(1) | [Python](Easy/344-Reverse-String.py) |
+| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two pointers (opposite ends) + swap | time O(n), space O(1) | [Python](Easy/344-Reverse-String.py) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Dict counter: count the supply, then use it up | time O(n + m), space O(1) (at most 26 letters) | [Python](Easy/383-Ransom-Note.py) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Dict counter + 2nd pass in original order | time O(n), space O(1) (≤ 26 letters) | [Python](Easy/387-First-Unique-Character-in-a-String.py) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash set + counter | time O(n + m), space O(m)   (n = len(stones), m = len(jewels)) | [Python](Easy/771-Jewels-and-Stones.py) |
