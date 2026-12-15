@@ -15,7 +15,7 @@ Easy/     Medium/     Hard/
 | # | Problem | Difficulty | Pattern | Big-O | Solution |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Dict as memory (number → position) | time O(n), space O(n) | [Python](Easy/1-Two-Sum.py) |
-| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers (opposite ends) | time O(n), space O(1) | [Python](Easy/125-Valid-Palindrome.py) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers: opposite ends, skip non-alphanumeric | time O(n), space O(1) | [Python](Easy/125-Valid-Palindrome.py) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Dict counter (count, then check values) | time O(n), space O(n) | [Python](Easy/169-Majority-Element.py) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays & Hashing (set) | time O(n), space O(n) | [Python](Easy/217-Contains-Duplicate.py) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Dict as memory (number → last position) | time O(n), space O(n) | [Python](Easy/219-Contains-Duplicate-II.py) |
